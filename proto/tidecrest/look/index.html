@@ -13,28 +13,29 @@
   .fx button { height:42px; padding:0 11px; font-size:13px; border-radius:14px; }
   .fx button.on { background:rgba(111,246,255,.3); border-color:#6ff6ff; }
   .fx button.night { background:rgba(120,90,255,.35); border-color:#b49bff; }
+  .title { left:0; right:0; top:calc(env(safe-area-inset-top) + 64px); text-align:center; pointer-events:none; transition: opacity .8s; }
+  .title.gone { opacity:0; }
+  .title h1 { margin:0; font: 800 46px/1 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; letter-spacing:.22em; padding-left:.22em;
+    color:#fff6e0; text-shadow: 0 0 18px rgba(255,200,120,.65), 0 2px 0 rgba(120,70,20,.5), 0 6px 30px rgba(0,30,50,.6); }
+  .title p { margin:10px 0 0; font: 600 14px/1 ui-rounded, system-ui, sans-serif; letter-spacing:.35em; color:#cdf6ff; text-transform:uppercase; text-shadow:0 0 12px rgba(0,180,220,.7); }
   .res { left:10px; right:10px; top:22%; padding:12px; font: 600 12px/1.5 ui-monospace, Menlo, monospace; white-space:pre-wrap; display:none; }
 </style>
-  <script type="module" crossorigin src="../assets/look-CSbOnNYh.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/scenery-DQojMa42.js">
-  <link rel="modulepreload" crossorigin href="../assets/render-CIDjMBzH.js">
-  <link rel="modulepreload" crossorigin href="../assets/guests-BpnY_NNo.js">
-  <link rel="stylesheet" crossorigin href="../assets/scenery-e6Q3_uPS.css">
+  <script type="module" crossorigin src="../assets/look-CYIO99ij.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/shafts-B_cY7u39.js">
+  <link rel="modulepreload" crossorigin href="../assets/render-Rn4GUdk7.js">
+  <link rel="modulepreload" crossorigin href="../assets/guests-CIeFYeoE.js">
+  <link rel="stylesheet" crossorigin href="../assets/shafts-e6Q3_uPS.css">
 </head>
 <body>
 <canvas id="c"></canvas>
 <a class="ui glass back" href="../">‹</a>
-<div class="ui glass top"><div class="hud" id="hud">loading Blender assets…</div></div>
-<div class="ui glass res" id="res"></div>
+<div class="ui glass top"><div class="hud" id="hud">loading…</div></div>
 <div class="ui fx" id="fx">
   <button id="night">☾ Night</button>
-  <button data-fx="caustics" class="on">Caustics</button>
-  <button data-fx="fog" class="on">Fog</button>
-  <button data-fx="rays" class="on">God rays</button>
-  <button data-fx="particles" class="on">Particles</button>
-  <button id="bloom">Glow: halo</button>
-  <button data-fx="surface" class="on">Surface</button>
-  <button id="bench">Bench</button>
+  <button id="dof" class="on">Tilt-shift</button>
+  <button id="tier">Quality: auto</button>
+  <button id="shot">Title shot</button>
 </div>
+<div class="ui title" id="title"><h1>TIDECREST</h1><p>a park beneath the tide</p></div>
 </body>
 </html>
