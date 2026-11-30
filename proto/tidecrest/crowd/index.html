@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%23d99a4e%22/%3E%3Cpath d=%22M6 18q5-5 10 0t10 0%22 stroke=%22%236ff6ff%22 stroke-width=%223%22 fill=%22none%22/%3E%3C/svg%3E" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#04121f" />
+<title>Tidecrest · Crowd sim + swimways (proto 2)</title>
+<style>
+  .top { left:56px; right:10px; top:calc(env(safe-area-inset-top) + 8px); padding:8px 10px; }
+  .top .hud { padding:0; color:#cfeff5; pointer-events:none; }
+  .bar { left:8px; right:8px; bottom:calc(env(safe-area-inset-bottom) + 10px); display:flex; flex-wrap:wrap; gap:6px; justify-content:center; }
+  .bar button { height:44px; padding:0 12px; font-size:13px; border-radius:14px; }
+  .bar button.on { background:rgba(111,246,255,.3); border-color:#6ff6ff; }
+  .legend { left:10px; bottom:calc(env(safe-area-inset-bottom) + 112px); padding:6px 10px; font-size:11px; color:#cfeff5; line-height:1.5; pointer-events:none; }
+  .legend i { display:inline-block; width:9px; height:9px; border-radius:5px; margin-right:5px; vertical-align:-1px; }
+  .res { left:10px; right:10px; top:40%; padding:12px; font: 600 12px/1.45 ui-monospace, Menlo, monospace; white-space:pre-wrap; display:none; }
+</style>
+  <script type="module" crossorigin src="../assets/crowd-qWxrpevJ.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/scenery-DQojMa42.js">
+  <link rel="modulepreload" crossorigin href="../assets/guests-BpnY_NNo.js">
+  <link rel="stylesheet" crossorigin href="../assets/scenery-e6Q3_uPS.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<a class="ui glass back" href="../">‹</a>
+<div class="ui glass top"><div class="hud" id="hud">starting sim…</div></div>
+<div class="ui glass legend"><i style="background:#26a69a"></i>merfolk (can swim)<br><i style="background:#1f8a8a;outline:1px solid #bfefff"></i>divers (glass helmets, walk only)<br><i style="background:#4b3f8f"></i>trenchfolk (deep-lovers)<br><i style="background:#ffc46b"></i>buoy-lantern swimway</div>
+<div class="ui glass res" id="res"></div>
+<div class="ui bar">
+  <button id="swim" class="on">Swimways ON</button>
+  <button id="spd">1×</button>
+  <button id="n">2000</button>
+  <button id="near" class="on">Near 24</button>
+  <button id="follow">Follow</button>
+  <button id="bench">Bench</button>
+</div>
+</body>
+</html>

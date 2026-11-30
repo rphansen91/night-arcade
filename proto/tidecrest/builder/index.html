@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%23d99a4e%22/%3E%3Cpath d=%22M6 18q5-5 10 0t10 0%22 stroke=%22%236ff6ff%22 stroke-width=%223%22 fill=%22none%22/%3E%3C/svg%3E" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="theme-color" content="#04121f" />
+<title>Tidecrest · Current-ride builder (proto 1)</title>
+  <script type="module" crossorigin src="../assets/builder-BzBJVdyo.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/scenery-DQojMa42.js">
+  <link rel="modulepreload" crossorigin href="../assets/render-CIDjMBzH.js">
+  <link rel="stylesheet" crossorigin href="../assets/scenery-e6Q3_uPS.css">
+  <link rel="stylesheet" crossorigin href="../assets/builder-BMAbQ32d.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<a class="ui glass back" href="../">‹</a>
+<div class="ui glass rate" id="rate">
+  <div class="dials">
+    <div class="dial w"><b id="rw">–</b><span>Wonder</span><i><em id="bw"></em></i></div>
+    <div class="dial r"><b id="rr">–</b><span>Rush</span><i><em id="br"></em></i></div>
+    <div class="dial c"><b id="rc">–</b><span>Churn</span><i><em id="bc"></em></i></div>
+  </div>
+  <div class="why" id="why"></div>
+  <div class="status" id="status">Pieces 0 · Zones 1 · 0:00</div>
+</div>
+<div class="ui rail glass" id="rail"></div>
+<div class="ui toast" id="toast"></div>
+<div class="ui dock" id="dock">
+  <div class="chips" id="chips"></div>
+  <div class="row">
+    <div class="side">
+      <button id="undo" class="sq">↶<small>Undo</small></button>
+      <button id="col" class="sq">⇡<small>Column</small></button>
+    </div>
+    <div class="wheel" id="wheel">
+      <div class="petal" data-cmd="straight" data-a="0">▲<small>Ahead</small></div>
+      <div class="petal" data-cmd="left" data-a="-45">↰<small>Left</small></div>
+      <div class="petal" data-cmd="right" data-a="45">↱<small>Right</small></div>
+      <div class="petal" data-cmd="dive" data-a="-90">⤵<small>Dive</small></div>
+      <div class="petal" data-cmd="rise" data-a="90">⤴<small>Rise</small></div>
+      <div class="petal" data-cmd="level" data-a="180">═<small>Level</small></div>
+      <div class="hub" id="hub"><b>Place</b><small id="hubsub">Ahead</small></div>
+    </div>
+    <div class="side">
+      <button id="close" class="sq">◎<small>Close</small></button>
+      <button id="pov" class="sq">◉<small>Ride</small></button>
+    </div>
+  </div>
+</div>
+<div class="ui hud" id="hud"></div>
+</body>
+</html>
